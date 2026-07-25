@@ -1,0 +1,8 @@
+# Ignore artifacts:
+.vscode
+node_modules
+build
+coverage
+prisma
+src/components/ui
+compose.yaml
